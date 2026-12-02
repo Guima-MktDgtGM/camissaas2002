@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Checkout Seguro — Camis SaaS | Renovação de Acesso (30 Dias)</title>
+<meta name="description" content="Renovação segura de acesso mensal por 30 dias aos web apps e conteúdos digitais da Camis SaaS."/>
+<link rel="canonical" href="https://camissaas2002.online/checkout/"/>
+<meta name="theme-color" content="#fff8fb"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23C9437B'/%3E%3Cpath d='M16 26c-5-3-8.5-7.2-8.5-12A8.5 8.5 0 0 1 16 5.5 8.5 8.5 0 0 1 24.5 14c0 4.8-3.5 9-8.5 12z' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M16 26V14' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--pink:#e8649a;--pink-deep:#c9437b;--blush:#fbe3ec;--soft:#fdeef4;--bg:#fff8fb;--ink:#3a2130;--slate:#5e4453;--muted:#8a6f7d;--line:#f4d7e3;--head:'Fraunces',Georgia,serif;--body:'Plus Jakarta Sans',sans-serif;--ok:#10b981;}
+body{font-family:var(--body);color:var(--ink);line-height:1.6;background:var(--bg);-webkit-font-smoothing:antialiased;}
+a{color:var(--pink-deep);}
+.top{background:rgba(255,248,251,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:16px 0;position:sticky;top:0;z-index:10;}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px;}
+.top .wrap{display:flex;align-items:center;gap:11px;}
+.home{display:flex;align-items:center;gap:11px;text-decoration:none;}
+.glyph{width:38px;height:38px;border-radius:12px;background:linear-gradient(140deg,#f590b9,var(--pink-deep));display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 8px 18px -8px rgba(232,100,154,.5);}
+.glyph svg{width:22px;height:22px;}
+.brand{font-family:var(--head);font-weight:700;font-size:19px;color:var(--ink);}
+.back{margin-left:auto;color:var(--slate);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;}
+.head-hero{text-align:center;padding:34px 0 22px;}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border:1px solid var(--line);color:var(--pink-deep);font-size:13px;font-weight:700;padding:5px 14px;border-radius:999px;margin-bottom:10px;}
+.head-hero h1{font-family:var(--head);font-size:32px;font-weight:700;color:var(--ink);letter-spacing:-.4px;}
+.head-hero p{font-size:15px;color:var(--slate);margin-top:6px;}
+.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:start;padding-bottom:44px;}
+@media(max-width:820px){.grid{grid-template-columns:1fr;}}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 10px 28px -14px rgba(201,67,123,.18);margin-bottom:18px;}
+.card-title{font-family:var(--head);font-size:18px;font-weight:700;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;}
+.step{width:24px;height:24px;border-radius:999px;background:var(--pink-deep);color:#fff;font-family:var(--body);font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+@media(max-width:560px){.plans{grid-template-columns:1fr;}}
+.plan{border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;transition:all .15s;}
+.plan:hover{border-color:var(--pink);}
+.plan.on{border-color:var(--pink-deep);background:var(--soft);}
+.plan-l{display:flex;align-items:center;gap:10px;}
+.plan-n{font-size:13.5px;font-weight:700;color:var(--ink);}
+.plan-d{font-size:11.5px;color:var(--muted);}
+.plan-p{font-size:15px;font-weight:800;color:var(--pink-deep);white-space:nowrap;}
+.extra{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);}
+.extra label{display:block;font-size:12.5px;font-weight:600;color:var(--slate);margin-bottom:6px;}
+.inp{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;font-size:14px;font-family:inherit;background:#fff;color:var(--ink);outline:none;}
+.inp:focus{border-color:var(--pink-deep);}
+.fg{margin-bottom:12px;}
+.fg label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;}
+.summary{position:sticky;top:84px;}
+.sum-line{display:flex;justify-content:space-between;font-size:14px;color:var(--slate);margin-bottom:8px;}
+.sum-total{border-top:1px solid var(--line);padding-top:12px;margin-top:10px;font-size:18px;font-weight:800;color:var(--ink);}
+.btn{width:100%;padding:15px;border:none;border-radius:12px;background:linear-gradient(135deg,var(--pink),var(--pink-deep));color:#fff;font-size:15.5px;font-weight:700;cursor:pointer;margin-top:14px;box-shadow:0 10px 22px -10px rgba(201,67,123,.65);transition:transform .12s,opacity .15s;}
+.btn:hover{transform:translateY(-1px);}
+.btn:disabled{opacity:.65;cursor:wait;transform:none;}
+.note{margin-top:12px;text-align:center;font-size:12px;color:var(--slate);background:var(--soft);padding:8px 10px;border-radius:10px;border:1px solid var(--line);}
+.alert{padding:14px 16px;border-radius:12px;margin-bottom:20px;font-size:14px;font-weight:600;display:none;}
+.alert.ok{display:block;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;}
+.alert.warn{display:block;background:#fffbeb;border:1px solid #fde68a;color:#92400e;}
+.alert.err{display:block;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;}
+.foot{border-top:1px solid var(--line);padding:26px 0;text-align:center;font-size:12.5px;color:var(--muted);}
+.foot-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:8px;}
+.foot-links a{color:var(--slate);text-decoration:none;font-weight:600;}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="/">
+      <span class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-2.5-7-6-7-10a7 7 0 0 1 7-7 7 7 0 0 1 7 7c0 4-3 7.5-7 10z"/><path d="M12 21V11"/><path d="M12 14c-1.6-.4-3-1.6-3.4-3.4M12 12c1.4-.3 2.6-1.3 3-2.8"/></svg></span>
+      <span class="brand">Camis SaaS</span>
+    </a>
+    <a class="back" href="/">← Voltar para a página inicial</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="head-hero">
+    <div class="badge">Renovação de Acesso Mensal • 30 Dias</div>
+    <h1>Checkout Seguro Stripe</h1>
+    <p>Escolha o plano de renovação do seu acesso digital aos conteúdos e web apps da Camis SaaS.</p>
+  </section>
+
+  <div id="status-banner" class="alert"></div>
+
+  <div class="grid">
+    <div>
+      <div class="card">
+        <div class="card-title"><span class="step">1</span> Selecione o Plano de Renovação (30 Dias)</div>
+        <div class="plans" id="plan-cards">
+          <label class="plan" data-c="900" onclick="pick(900,'Renovação Essencial Light (30 Dias)',this)">
+            <div class="plan-l"><input type="radio" name="p" value="900"><div><div class="plan-n">Plano Light</div><div class="plan-d">Acesso reduzido (30 dias)</div></div></div>
+            <div class="plan-p">&euro; 9,00</div>
+          </label>
+          <label class="plan on" data-c="1490" onclick="pick(1490,'Guia Digital de Nutrição & Bem-Estar (30 Dias)',this)">
+            <div class="plan-l"><input type="radio" name="p" value="1490" checked><div><div class="plan-n">Plano Essencial</div><div class="plan-d">Renovação padrão (30 dias)</div></div></div>
+            <div class="plan-p">&euro; 14,90</div>
+          </label>
+          <label class="plan" data-c="2700" onclick="pick(2700,'Guia Digital Bem-Estar Completo (30 Dias)',this)">
+            <div class="plan-l"><input type="radio" name="p" value="2700"><div><div class="plan-n">Plano Completo</div><div class="plan-d">App + Guias digitais (30 dias)</div></div></div>
+            <div class="plan-p">&euro; 27,00</div>
+          </label>
+          <label class="plan" data-c="3500" onclick="pick(3500,'Programa Premium de Orações & Bem-Estar (30 Dias)',this)">
+            <div class="plan-l"><input type="radio" name="p" value="3500"><div><div class="plan-n">Plano Premium</div><div class="plan-d">Trilhas avançadas (30 dias)</div></div></div>
+            <div class="plan-p">&euro; 35,00</div>
+          </label>
+          <label class="plan" data-c="3700" onclick="pick(3700,'Coleção Frequências & Planilhas (30 Dias)',this)">
+            <div class="plan-l"><input type="radio" name="p" value="3700"><div><div class="plan-n">Coleção Avançada</div><div class="plan-d">Biblioteca completa (30 dias)</div></div></div>
+            <div class="plan-p">&euro; 37,00</div>
+          </label>
+          <label class="plan" data-c="6700" onclick="pick(6700,'Acesso Integral VIP Camis SaaS (30 Dias)',this)">
+            <div class="plan-l"><input type="radio" name="p" value="6700"><div><div class="plan-n">Acesso VIP Integral</div><div class="plan-d">Todos os módulos (30 dias)</div></div></div>
+            <div class="plan-p">&euro; 67,00</div>
+          </label>
+        </div>
+
+        <div class="extra">
+          <label for="dd-val">Outros valores de renovação / módulos específicos:</label>
+          <select id="dd-val" class="inp" onchange="pickDrop(this)">
+            <option value="">— Selecionar outro plano de renovação (30 dias) —</option>
+            <option value="600|Módulo Complementar Básico (30 Dias)">&euro; 6,00 — Módulo Complementar Básico (30 Dias)</option>
+            <option value="700|Módulo de Apoio Diário (30 Dias)">&euro; 7,00 — Módulo de Apoio Diário (30 Dias)</option>
+            <option value="890|Acesso Digital Introdutório (30 Dias)">&euro; 8,90 — Acesso Digital Introdutório (30 Dias)</option>
+            <option value="900|Renovação Essencial Light (30 Dias)">&euro; 9,00 — Renovação Essencial Light (30 Dias)</option>
+            <option value="990|Guia Rápido de Rotina (30 Dias)">&euro; 9,90 — Guia Rápido de Rotina (30 Dias)</option>
+            <option value="1200|Plano Mensal Simplificado (30 Dias)">&euro; 12,00 — Plano Mensal Simplificado (30 Dias)</option>
+            <option value="1490|Guia Digital de Nutrição & Bem-Estar (30 Dias)">&euro; 14,90 — Guia Digital de Nutrição & Bem-Estar (30 Dias)</option>
+            <option value="1700|Plano Equilíbrio Alimentar (30 Dias)">&euro; 17,00 — Plano Equilíbrio Alimentar (30 Dias)</option>
+            <option value="1990|Programa Receitas Funcionais Plus (30 Dias)">&euro; 19,90 — Programa Receitas Funcionais Plus (30 Dias)</option>
+            <option value="2700|Guia Digital Bem-Estar Completo (30 Dias)">&euro; 27,00 — Guia Digital Bem-Estar Completo (30 Dias)</option>
+            <option value="2990|Assinatura Mensal Guiada (30 Dias)">&euro; 29,90 — Assinatura Mensal Guiada (30 Dias)</option>
+            <option value="3490|Programa Avançado Bem-Estar (30 Dias)">&euro; 34,90 — Programa Avançado Bem-Estar (30 Dias)</option>
+            <option value="3500|Programa Premium de Orações & Bem-Estar (30 Dias)">&euro; 35,00 — Programa Premium de Orações & Bem-Estar (30 Dias)</option>
+            <option value="3700|Coleção Frequências & Planilhas (30 Dias)">&euro; 37,00 — Coleção Frequências & Planilhas (30 Dias)</option>
+            <option value="3790|Planilhas Alimentares Personalizadas (30 Dias)">&euro; 37,90 — Planilhas Alimentares Personalizadas (30 Dias)</option>
+            <option value="6700|Acesso Integral VIP Camis SaaS (30 Dias)">&euro; 67,00 — Acesso Integral VIP Camis SaaS (30 Dias)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="step">2</span> Seu E-mail de Acesso</div>
+        <div class="fg">
+          <label for="email">E-mail para liberação da renovação (30 dias)</label>
+          <input type="email" id="email" class="inp" placeholder="seuemail@exemplo.com" required/>
+        </div>
+        <p style="font-size:12.5px;color:var(--muted);">Os dados do cartão são inseridos diretamente no ambiente criptografado oficial da Stripe na próxima tela.</p>
+      </div>
+    </div>
+
+    <aside class="summary">
+      <div class="card">
+        <div class="card-title" style="border:none;margin-bottom:8px;padding:0;">Resumo da Renovação</div>
+        <p id="r-nome" style="font-size:14px;font-weight:700;color:var(--pink-deep);margin-bottom:14px;">Guia Digital de Nutrição &amp; Bem-Estar (30 Dias)</p>
+        <div class="sum-line"><span>Validade do acesso</span><span>30 dias (acesso temporário)</span></div>
+        <div class="sum-line"><span>Subtotal</span><span id="r-sub">&euro; 14,90</span></div>
+        <div class="sum-line sum-total"><span>Total a pagar</span><span id="r-tot">&euro; 14,90</span></div>
+
+        <button class="btn" id="btn-pagar" type="button" onclick="irParaStripe()">Pagar com Segurança na Stripe</button>
+        <div class="note">Na fatura do cartão aparecerá: <b>SERVICOS</b> • Garantia de 14 dias</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="/terms/">Termos</a>
+      <a href="/refund/">Reembolso</a>
+      <a href="/privacy/">Privacidade</a>
+      <a href="/delivery/">Entrega</a>
+      <a href="/contact/">Contato</a>
+    </div>
+    <p>&copy; 2026 Camis SaaS • Camila de Caldas Pereira Bona • Suporte: <a href="mailto:camisdr4@gmail.com">camisdr4@gmail.com</a></p>
+  </div>
+</footer>
+
+<script>
+  var CENTAVOS = 1490;
+  var PRODUTO = 'Guia Digital de Nutrição & Bem-Estar (30 Dias)';
+  function fmt(c){ return '€ ' + (c/100).toFixed(2).replace('.', ','); }
+  function upd(c, n){
+    CENTAVOS = c; PRODUTO = n;
+    document.getElementById('r-nome').textContent = n;
+    document.getElementById('r-sub').textContent = fmt(c);
+    document.getElementById('r-tot').textContent = fmt(c);
+  }
+  function pick(c, n, el){
+    document.querySelectorAll('.plan').forEach(function(p){ p.classList.remove('on'); var r=p.querySelector('input'); if(r) r.checked=false; });
+    if(el){ el.classList.add('on'); var r=el.querySelector('input'); if(r) r.checked=true; }
+    document.getElementById('dd-val').value = '';
+    upd(c, n);
+  }
+  function pickDrop(sel){
+    if(!sel.value) return;
+    var pts = sel.value.split('|');
+    document.querySelectorAll('.plan').forEach(function(p){ p.classList.remove('on'); var r=p.querySelector('input'); if(r) r.checked=false; });
+    upd(Number(pts[0]), pts[1]);
+  }
+  async function irParaStripe(){
+    var btn = document.getElementById('btn-pagar');
+    var email = (document.getElementById('email').value || '').trim();
+    var banner = document.getElementById('status-banner');
+    banner.className = 'alert'; banner.textContent = '';
+    btn.disabled = true; btn.textContent = 'Conectando à Stripe...';
+    try{
+      var res = await fetch('https://stripe-camila.vendasonlinemktdgtgm.workers.dev/api/checkout-session', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ centavos: CENTAVOS, produto: PRODUTO, email: email })
+      });
+      var d = await res.json();
+      if(d && d.sucesso && d.url){ window.location.href = d.url; return; }
+      banner.className = 'alert err';
+      banner.textContent = (d && d.mensagem) || 'Não foi possível iniciar o pagamento.';
+    }catch(e){
+      banner.className = 'alert err';
+      banner.textContent = 'Erro de conexão com a Stripe. Tente novamente.';
+    }
+    btn.disabled = false; btn.textContent = 'Pagar com Segurança na Stripe';
+  }
+  (function(){
+    var q = new URLSearchParams(location.search);
+    var st = q.get('status');
+    var b = document.getElementById('status-banner');
+    if(st === 'sucesso'){ b.className = 'alert ok'; b.textContent = 'Renovação confirmada! Seu acesso por 30 dias foi atualizado.'; }
+    else if(st === 'cancelado'){ b.className = 'alert warn'; b.textContent = 'Pagamento cancelado. Você pode escolher outro plano abaixo quando quiser.'; }
+    var v = q.get('valor');
+    if(v){
+      var c = Math.round(Number(String(v).replace(',','.')) * 100);
+      var card = document.querySelector('.plan[data-c="' + c + '"]');
+      if(card){ card.click(); }
+      else {
+        var dd = document.getElementById('dd-val');
+        for(var i=0;i<dd.options.length;i++){
+          if(dd.options[i].value.indexOf(c + '|') === 0){ dd.selectedIndex = i; pickDrop(dd); break; }
+        }
+      }
+    }
+  })();
+</script>
+</body>
+</html>
